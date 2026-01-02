@@ -1,0 +1,223 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "defs": {
+    "ash0": "#121212",
+    "ash1": "#8a8a8a",
+    "ash2": "#767676",
+    "ash3": "#9e9e9e",
+    "ash4": "#626262",
+    "ash5": "#8a8a8a",
+    "ash6": "#767676",
+    "ash7": "#e0e0e0",
+    "ash8": "#8a8a8a",
+    "ash9": "#9e9e9e",
+    "ash10": "#767676",
+    "ash11": "#b2b2b2",
+    "ash12": "#626262",
+    "ash13": "#8a8a8a",
+    "ash14": "#9e9e9e",
+    "ash15": "#ffffff"
+  },
+  "theme": {
+    "primary": {
+      "dark": "ash9",
+      "light": "ash9"
+    },
+    "secondary": {
+      "dark": "ash7",
+      "light": "ash7"
+    },
+    "accent": {
+      "dark": "ash11",
+      "light": "ash11"
+    },
+    "error": {
+      "dark": "ash1",
+      "light": "ash1"
+    },
+    "warning": {
+      "dark": "ash13",
+      "light": "ash13"
+    },
+    "success": {
+      "dark": "ash14",
+      "light": "ash14"
+    },
+    "info": {
+      "dark": "ash9",
+      "light": "ash9"
+    },
+    "text": {
+      "dark": "ash7",
+      "light": "ash0"
+    },
+    "textMuted": {
+      "dark": "ash1",
+      "light": "ash4"
+    },
+    "background": {
+      "dark": "ash0",
+      "light": "ash15"
+    },
+    "backgroundPanel": {
+      "dark": "ash0",
+      "light": "ash7"
+    },
+    "backgroundElement": {
+      "dark": "ash4",
+      "light": "ash7"
+    },
+    "border": {
+      "dark": "ash4",
+      "light": "ash1"
+    },
+    "borderActive": {
+      "dark": "ash7",
+      "light": "ash4"
+    },
+    "borderSubtle": {
+      "dark": "ash4",
+      "light": "ash1"
+    },
+    "diffAdded": {
+      "dark": "ash14",
+      "light": "ash14"
+    },
+    "diffRemoved": {
+      "dark": "ash1",
+      "light": "ash1"
+    },
+    "diffContext": {
+      "dark": "ash4",
+      "light": "ash4"
+    },
+    "diffHunkHeader": {
+      "dark": "ash4",
+      "light": "ash4"
+    },
+    "diffHighlightAdded": {
+      "dark": "ash14",
+      "light": "ash14"
+    },
+    "diffHighlightRemoved": {
+      "dark": "ash1",
+      "light": "ash1"
+    },
+    "diffAddedBg": {
+      "dark": "#1a1a1a",
+      "light": "#f0f0f0"
+    },
+    "diffRemovedBg": {
+      "dark": "#1a1a1a",
+      "light": "#f0f0f0"
+    },
+    "diffContextBg": {
+      "dark": "ash0",
+      "light": "ash7"
+    },
+    "diffLineNumber": {
+      "dark": "ash4",
+      "light": "ash7"
+    },
+    "diffAddedLineNumberBg": {
+      "dark": "#1a1a1a",
+      "light": "#f0f0f0"
+    },
+    "diffRemovedLineNumberBg": {
+      "dark": "#1a1a1a",
+      "light": "#f0f0f0"
+    },
+    "markdownText": {
+      "dark": "ash7",
+      "light": "ash0"
+    },
+    "markdownHeading": {
+      "dark": "ash9",
+      "light": "ash9"
+    },
+    "markdownLink": {
+      "dark": "ash7",
+      "light": "ash7"
+    },
+    "markdownLinkText": {
+      "dark": "ash11",
+      "light": "ash11"
+    },
+    "markdownCode": {
+      "dark": "ash14",
+      "light": "ash14"
+    },
+    "markdownBlockQuote": {
+      "dark": "ash4",
+      "light": "ash4"
+    },
+    "markdownEmph": {
+      "dark": "ash13",
+      "light": "ash13"
+    },
+    "markdownStrong": {
+      "dark": "ash9",
+      "light": "ash9"
+    },
+    "markdownHorizontalRule": {
+      "dark": "ash4",
+      "light": "ash4"
+    },
+    "markdownListItem": {
+      "dark": "ash7",
+      "light": "ash7"
+    },
+    "markdownListEnumeration": {
+      "dark": "ash11",
+      "light": "ash11"
+    },
+    "markdownImage": {
+      "dark": "ash7",
+      "light": "ash7"
+    },
+    "markdownImageText": {
+      "dark": "ash11",
+      "light": "ash11"
+    },
+    "markdownCodeBlock": {
+      "dark": "ash7",
+      "light": "ash0"
+    },
+    "syntaxComment": {
+      "dark": "ash4",
+      "light": "ash4"
+    },
+    "syntaxKeyword": {
+      "dark": "ash9",
+      "light": "ash9"
+    },
+    "syntaxFunction": {
+      "dark": "ash7",
+      "light": "ash7"
+    },
+    "syntaxVariable": {
+      "dark": "ash11",
+      "light": "ash11"
+    },
+    "syntaxString": {
+      "dark": "ash14",
+      "light": "ash14"
+    },
+    "syntaxNumber": {
+      "dark": "ash15",
+      "light": "ash15"
+    },
+    "syntaxType": {
+      "dark": "ash11",
+      "light": "ash11"
+    },
+    "syntaxOperator": {
+      "dark": "ash9",
+      "light": "ash9"
+    },
+    "syntaxPunctuation": {
+      "dark": "ash7",
+      "light": "ash0"
+    }
+  }
+}
